@@ -63,6 +63,8 @@ Lately I'm focused on securing AI-powered products (LLM agents, tool integration
 `Jun 2025 – Present` · Osasco, Brazil
 
 - Co-designed **"Security in Web Applications"** with **70+ hands-on videos** covering OWASP Top 10 across Node.js, React, Spring, and GraphQL
+- Created **"Web Pentest: Hands-on Vulnerability Exploitation and Payloads"**: SQL injection (manual and with sqlmap), XSS, IDOR, CSRF, SSRF with cloud pivoting, malicious file uploads, and AI-assisted pentest reporting
+- Created **"REST API Pentest: Hands-on Vulnerability Exploitation"**: API recon from OpenAPI specs and brute-forcing, BOLA, BFLA, mass assignment, JWT and rate-limiting flaws, and attack automation with Python, Postman CLI, and Burp Suite
 
 ### 🇧🇷 RNP – Hackers do Bem — Mentor
 `Feb 2025 – Aug 2025` · Osasco, Brazil
