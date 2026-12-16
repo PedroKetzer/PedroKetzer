@@ -4,19 +4,18 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedroketzer/)
 
-```
-🔐 Securing fintech systems processing $2.3B+/quarter
+🔐 Securing a SaaS security platform trusted by 70,000+ organizations
+🤖 Building AI-assisted AppSec automation with LLM agents
+💰 Previously secured fintech systems processing $2.3B+/quarter
 🎯 Identified a $300M financial risk through attack simulation
-🐛 Managed 500+ unique vulnerabilities | 95% SLA
-```
 
 ---
 
 ## 🧬 About Me
 
-Application Security Engineer with **3+ years** shipping security at scale in high-growth fintech. I partner with engineering teams to design and build security solutions that let developers move quickly and safely — from threat modeling and secure code review to building AppSec tooling that scales across services.
+Application Security Engineer with **4+ years** of shipping security at scale across fintech and SaaS security. I partner with engineering teams so developers can move fast and safely: threat modeling, secure code review, pentesting, and AppSec automation that scales across services.
 
-Passionate about pragmatic risk management, developer experience, and turning vulnerability data into actionable insights.
+Lately I'm focused on securing AI-powered products (LLM agents, tool integrations, prompt-driven automation) and on using AI to make security work faster and more accurate.
 
 ---
 
@@ -25,16 +24,24 @@ Passionate about pragmatic risk management, developer experience, and turning vu
 | Domain | Tools & Techniques |
 |---|---|
 | **🎯 AppSec Core** | Threat Modeling (STRIDE) · Pentesting · Secure Code Review · Bug Bounty Triage · Security Reviews · OWASP Top 10 |
-| **🔬 Security Tooling** | SAST · DAST · Network Scanners · Dependency Scanning |
-| **💻 Languages** | Go · Java · TypeScript · JavaScript · Python · PHP |
-| **☁️ Cloud & Infrastructure** | AWS Security · Terraform · Kubernetes · Docker · GitHub Actions · GitLab CI/CD |
+| **🤖 AI Security** | LLM Agent Security · Prompt Injection · MCP · AI-Assisted Code Review |
+| **🔬 Security Tooling** | SAST · DAST · Secret Scanning · Dependency Scanning · IaC Scanning |
+| **💻 Languages** | Go · Java · Python · TypeScript · JavaScript · Ruby · C#/.NET · PHP |
+| **☁️ Cloud & Infrastructure** | AWS · Azure · Terraform · Kubernetes · Docker · GitHub Actions · GitLab CI/CD |
 
 ---
 
 ## 💼 Experience
 
+### 🟣 KnowBe4 — Application Security Engineer
+`Jun 2026 – Present` · Remote, Brazil
+
+- Secured a SaaS security platform trusted by **70,000+ organizations** worldwide, along with its AI-powered products, through threat modeling (STRIDE), pentesting, and secure code reviews across multiple engineering teams
+- Assess AI-powered features (LLM agents, tool integrations) for prompt injection, data exposure, and authorization flaws
+- Build AI-assisted automation for security reviews, threat-model context generation, and adversarial finding validation
+
 ### 🟡 Mercado Libre — Cyber Security Developer
-`Aug 2023 – Present` · Osasco, Brazil
+`Aug 2023 – Jun 2026` · Osasco, Brazil
 
 - Secured financial products processing **$2.3B+/quarter** via threat modeling, pentesting, and code reviews across Go, Java, Python, and JS systems
 - Identified a **$300M financial risk** by reproducing insider attack scenarios in the financial ecosystem using AI-powered tools in 2 weeks
@@ -86,6 +93,5 @@ Passionate about pragmatic risk management, developer experience, and turning vu
 🇧🇷 Portuguese (Native) · 🇺🇸 English (Advanced) · 🇪🇸 Spanish (Advanced)
 
 ---
-
 
 ![Profile Views](https://komarev.com/ghpvc/?username=pedroketzer&color=red&style=flat-square)
